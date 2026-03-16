@@ -1,0 +1,7 @@
+requests
+pandas
+PyQt6
+matplotlib
+seaborn
+pymongo
+dnspython
